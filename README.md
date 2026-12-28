@@ -1,95 +1,97 @@
-<!-- Animated Typing SVG -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=600&lines=Building+modern+full-stack+web+apps;Crafting+interactive+user+experiences;Creator+of+newbooky.com+%26+myfit.pt;Always+learning+new+technologies+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- Optional: Your custom 3D banner image -->
 <div align="center">
-  <img src="github.png" alt="Alexandre Pereira 3D Banner" width="85%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00f2fe&height=220&section=header&text=Alexandre%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Founder%20%7C%20Product%20Builder&descAlignY=58&descSize=17" width="100%" alt="Alexandre Pereira" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=00F2FE&center=true&vCenter=true&width=650&lines=Building+scalable+SaaS+products;Turning+ideas+into+real+businesses;Full-stack+development+%26+AI;Founder+of+Newbooky+%26+MyFit" alt="About me" />
+
+  <img src="github.png" width="90%" alt="Alexandre Pereira Developer Banner" />
+
+  <a href="https://www.linkedin.com/in/alexandretpereira/">
+    <img src="https://img.shields.io/badge/LinkedIn-1F6FEB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:job.alexandre.pereira@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-161B22?style=for-the-badge&logo=gmail&logoColor=00F2FE" alt="Contact" />
+  </a>
 </div>
 
-<br>
+## 👨‍💻 About Me
 
-<!-- Animated Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+I'm a software engineer and independent product builder based in Portugal, passionate about creating digital products that solve real business problems.
 
-<br>
+- 🚀 Building and growing my own SaaS products.
+- 🤖 Exploring AI, automation and intelligent workflows.
+- ⚡ Developing scalable full-stack applications.
+- 🎨 Passionate about product design and user experience.
 
-### 🚀 Featured Personal Projects
+## 🚀 Products I'm Building
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://newbooky.com" target="_blank">📚 newbooky.com</a>
-      </h3>
-      <p align="center">
-        A modern web platform focused on simplifying online discovery and booking/reading experiences with a clean, fast interface.
+      <h3>Newbooky</h3>
+      <p>Business Management SaaS</p>
+      <p>
+        An all-in-one platform helping businesses manage operations, bookings,
+        customer relationships, loyalty and automation.
       </p>
-      <p align="center">
-        <a href="https://newbooky.com" target="_blank">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-00F2FE?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Visit newbooky.com" />
-        </a>
+      <p>
+        Built for barbershops, restaurants, beauty salons, clinics,
+        construction companies, travel agencies and more.
       </p>
+      <img src="https://img.shields.io/badge/SaaS-1F6FEB?style=flat-square" />
+      <img src="https://img.shields.io/badge/B2B-161B22?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI-161B22?style=flat-square" />
+      <br /><br />
+      <a href="https://newbooky.com">
+        <img src="https://img.shields.io/badge/Explore_Newbooky-00F2FE?style=for-the-badge&logoColor=0d1117" />
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">
-        <a href="https://myfit.pt" target="_blank">💪 myfit.pt</a>
-      </h3>
-      <p align="center">
-        A fitness-oriented web application designed to help users track progress, organize routines, and manage wellness goals seamlessly.
+      <h3>MyFit</h3>
+      <p>Fitness & Wellness Technology</p>
+      <p>
+        A digital fitness platform designed to help people organize
+        workouts, track progress and achieve their personal fitness goals.
       </p>
-      <p align="center">
-        <a href="https://myfit.pt" target="_blank">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit myfit.pt" />
-        </a>
-      </p>
+      <img src="https://img.shields.io/badge/FitTech-1F6FEB?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI-161B22?style=flat-square" />
+      <br /><br />
+      <a href="https://myfit.pt">
+        <img src="https://img.shields.io/badge/Explore_MyFit-00F2FE?style=for-the-badge&logoColor=0d1117" />
+      </a>
     </td>
   </tr>
 </table>
 
-<br>
-
-<!-- Animated Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br>
-
-### 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,materialui,nodejs,php&theme=dark&perline=8" alt="Technologies I use daily" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,html,css&theme=dark" />
+
+**Backend & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=nodejs,php,mongodb,postgres,docker,vercel,git,github&theme=dark" />
+
 </div>
 
-<br>
+## 📊 GitHub Activity
 
-<!-- GitHub 3D-style Dark Stats -->
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=alenet1992&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&icon_color=1f6feb" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alenet1992&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alenet1992&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub statistics" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alenet1992&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+
+  <br />
+
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=alenet1992&theme=react-dark&hide_border=true&bg_color=0d1117&color=00f2fe&line=1f6feb&point=ffffff" alt="Contribution graph" />
 </div>
 
-<br>
-
-<!-- Animated Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br>
-
-### 📬 Let's Connect
+---
 
 <div align="center">
-  <a href="mailto:job.alexandre.pereira@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00f2fe&labelColor=161b22" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/alexandretpereira/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f2fe&labelColor=161b22" alt="LinkedIn" />
-  </a>
-</div>
+  <i>Building software. Creating products. Solving real problems.</i>
 
-<!-- Animated 3D Footer Wave -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
 </div>
