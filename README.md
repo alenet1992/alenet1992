@@ -1,8 +1,3 @@
-<!-- 3D / Cyberpunk Header Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00f2fe&height=220&section=header&text=Alexandre%20Pereira&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%203D%20Web%20%26%20Digital%20Products&descAlignY=60&descSize=18" alt="Alexandre Pereira Header" width="100%" />
-</div>
-
 <!-- Animated Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
